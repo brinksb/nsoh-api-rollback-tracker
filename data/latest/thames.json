@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T03:42:53.821283+00:00",
+  "timestamp": "2026-12-23T10:58:20.820121+00:00",
   "source": "thames",
   "records": [
     {
@@ -1201,11 +1201,11 @@
     },
     {
       "location_id": "TWL00102",
-      "status": 0,
-      "status_start": 1797943500000,
-      "latest_event_start": 1797937200000,
-      "latest_event_end": 1797943500000,
-      "last_updated": 1797943500000,
+      "status": 1,
+      "status_start": 1798020900000,
+      "latest_event_start": 1798020900000,
+      "latest_event_end": null,
+      "last_updated": 1798020900000,
       "source": "thames"
     },
     {
@@ -1876,11 +1876,11 @@
     },
     {
       "location_id": "TWL00178",
-      "status": 0,
-      "status_start": 1797993000000,
-      "latest_event_start": 1797570900000,
-      "latest_event_end": 1797993000000,
-      "last_updated": 1797993000000,
+      "status": 1,
+      "status_start": 1798010100000,
+      "latest_event_start": 1798010100000,
+      "latest_event_end": null,
+      "last_updated": 1798010100000,
       "source": "thames"
     },
     {
@@ -1948,11 +1948,11 @@
     },
     {
       "location_id": "TWL00172",
-      "status": 1,
-      "status_start": 1797885000000,
+      "status": 0,
+      "status_start": 1798001100000,
       "latest_event_start": 1797885000000,
-      "latest_event_end": null,
-      "last_updated": 1797885000000,
+      "latest_event_end": 1798001100000,
+      "last_updated": 1798001100000,
       "source": "thames"
     },
     {
@@ -2534,10 +2534,10 @@
     {
       "location_id": "TWL00233",
       "status": 1,
-      "status_start": 1797991200000,
-      "latest_event_start": 1797991200000,
+      "status_start": 1797999300000,
+      "latest_event_start": 1797999300000,
       "latest_event_end": null,
-      "last_updated": 1797991200000,
+      "last_updated": 1797999300000,
       "source": "thames"
     },
     {
@@ -2902,11 +2902,11 @@
     },
     {
       "location_id": "TWL00262",
-      "status": 1,
-      "status_start": 1797651900000,
+      "status": 0,
+      "status_start": 1797995700000,
       "latest_event_start": 1797651900000,
-      "latest_event_end": null,
-      "last_updated": 1797651900000,
+      "latest_event_end": 1797995700000,
+      "last_updated": 1797995700000,
       "source": "thames"
     },
     {
@@ -4108,11 +4108,11 @@
     },
     {
       "location_id": "TWL00370",
-      "status": 1,
-      "status_start": 1797580800000,
+      "status": 0,
+      "status_start": 1798000200000,
       "latest_event_start": 1797580800000,
-      "latest_event_end": null,
-      "last_updated": 1797580800000,
+      "latest_event_end": 1798000200000,
+      "last_updated": 1798000200000,
       "source": "thames"
     },
     {
