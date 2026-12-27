@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T19:59:45.226252+00:00",
+  "timestamp": "2026-12-27T23:41:38.707592+00:00",
   "source": "thames",
   "records": [
     {
@@ -4396,11 +4396,11 @@
     },
     {
       "location_id": "TWL00728",
-      "status": 0,
-      "status_start": 1797712200000,
-      "latest_event_start": 1797705900000,
-      "latest_event_end": 1797712200000,
-      "last_updated": 1797712200000,
+      "status": -1,
+      "status_start": 1798234200000,
+      "latest_event_start": null,
+      "latest_event_end": null,
+      "last_updated": 1798234200000,
       "source": "thames"
     },
     {
