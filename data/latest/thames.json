@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T00:39:46.738527+00:00",
+  "timestamp": "2027-01-02T07:11:42.437372+00:00",
   "source": "thames",
   "records": [
     {
@@ -193,11 +193,11 @@
     },
     {
       "location_id": "TWL00459",
-      "status": 1,
-      "status_start": 1798836300000,
+      "status": 0,
+      "status_start": 1798856100000,
       "latest_event_start": 1798836300000,
-      "latest_event_end": null,
-      "last_updated": 1798836300000,
+      "latest_event_end": 1798856100000,
+      "last_updated": 1798856100000,
       "source": "thames"
     },
     {
@@ -247,11 +247,11 @@
     },
     {
       "location_id": "TWL00478",
-      "status": 1,
-      "status_start": 1798848000000,
+      "status": 0,
+      "status_start": 1798853400000,
       "latest_event_start": 1798848000000,
-      "latest_event_end": null,
-      "last_updated": 1798848000000,
+      "latest_event_end": 1798853400000,
+      "last_updated": 1798853400000,
       "source": "thames"
     },
     {
@@ -265,11 +265,11 @@
     },
     {
       "location_id": "TWL00024",
-      "status": 1,
-      "status_start": 1798798920000,
-      "latest_event_start": 1798798920000,
-      "latest_event_end": null,
-      "last_updated": 1798798920000,
+      "status": 0,
+      "status_start": 1798864320000,
+      "latest_event_start": 1798864080000,
+      "latest_event_end": 1798864320000,
+      "last_updated": 1798864320000,
       "source": "thames"
     },
     {
@@ -427,11 +427,11 @@
     },
     {
       "location_id": "TWL00038",
-      "status": 1,
-      "status_start": 1798815960000,
+      "status": 0,
+      "status_start": 1798850520000,
       "latest_event_start": 1798815960000,
-      "latest_event_end": null,
-      "last_updated": 1798815960000,
+      "latest_event_end": 1798850520000,
+      "last_updated": 1798850520000,
       "source": "thames"
     },
     {
@@ -472,11 +472,11 @@
     },
     {
       "location_id": "TWL00042",
-      "status": 1,
-      "status_start": 1798830000000,
+      "status": 0,
+      "status_start": 1798857900000,
       "latest_event_start": 1798830000000,
-      "latest_event_end": null,
-      "last_updated": 1798830000000,
+      "latest_event_end": 1798857900000,
+      "last_updated": 1798857900000,
       "source": "thames"
     },
     {
@@ -517,11 +517,11 @@
     },
     {
       "location_id": "TWL00047",
-      "status": 1,
-      "status_start": 1798801560000,
+      "status": 0,
+      "status_start": 1798861080000,
       "latest_event_start": 1798801560000,
-      "latest_event_end": null,
-      "last_updated": 1798801560000,
+      "latest_event_end": 1798861080000,
+      "last_updated": 1798861080000,
       "source": "thames"
     },
     {
@@ -805,11 +805,11 @@
     },
     {
       "location_id": "TWL00124",
-      "status": 1,
-      "status_start": 1798844400000,
-      "latest_event_start": 1798844400000,
-      "latest_event_end": null,
-      "last_updated": 1798844400000,
+      "status": 0,
+      "status_start": 1798861500000,
+      "latest_event_start": 1798858800000,
+      "latest_event_end": 1798861500000,
+      "last_updated": 1798861500000,
       "source": "thames"
     },
     {
@@ -958,11 +958,11 @@
     },
     {
       "location_id": "TWL00086",
-      "status": 1,
-      "status_start": 1798794900000,
+      "status": 0,
+      "status_start": 1798852500000,
       "latest_event_start": 1798794900000,
-      "latest_event_end": null,
-      "last_updated": 1798794900000,
+      "latest_event_end": 1798852500000,
+      "last_updated": 1798852500000,
       "source": "thames"
     },
     {
@@ -1093,11 +1093,11 @@
     },
     {
       "location_id": "TWL00093",
-      "status": 1,
-      "status_start": 1798816200000,
+      "status": 0,
+      "status_start": 1798857240000,
       "latest_event_start": 1798816200000,
-      "latest_event_end": null,
-      "last_updated": 1798816200000,
+      "latest_event_end": 1798857240000,
+      "last_updated": 1798857240000,
       "source": "thames"
     },
     {
@@ -1318,11 +1318,11 @@
     },
     {
       "location_id": "TWL00115",
-      "status": 1,
-      "status_start": 1798805520000,
-      "latest_event_start": 1798805520000,
-      "latest_event_end": null,
-      "last_updated": 1798805520000,
+      "status": 0,
+      "status_start": 1798866960000,
+      "latest_event_start": 1798866720000,
+      "latest_event_end": 1798866960000,
+      "last_updated": 1798866960000,
       "source": "thames"
     },
     {
@@ -1345,11 +1345,11 @@
     },
     {
       "location_id": "TWL00119",
-      "status": 1,
-      "status_start": 1798798560000,
-      "latest_event_start": 1798798560000,
-      "latest_event_end": null,
-      "last_updated": 1798798560000,
+      "status": 0,
+      "status_start": 1798866480000,
+      "latest_event_start": 1798864800000,
+      "latest_event_end": 1798866480000,
+      "last_updated": 1798866480000,
       "source": "thames"
     },
     {
@@ -1390,11 +1390,11 @@
     },
     {
       "location_id": "TWL00122",
-      "status": 1,
-      "status_start": 1798808160000,
+      "status": 0,
+      "status_start": 1798859040000,
       "latest_event_start": 1798808160000,
-      "latest_event_end": null,
-      "last_updated": 1798808160000,
+      "latest_event_end": 1798859040000,
+      "last_updated": 1798859040000,
       "source": "thames"
     },
     {
@@ -1471,11 +1471,11 @@
     },
     {
       "location_id": "TWL00150",
-      "status": 1,
-      "status_start": 1798805700000,
+      "status": 0,
+      "status_start": 1798850700000,
       "latest_event_start": 1798805700000,
-      "latest_event_end": null,
-      "last_updated": 1798805700000,
+      "latest_event_end": 1798850700000,
+      "last_updated": 1798850700000,
       "source": "thames"
     },
     {
@@ -1571,10 +1571,10 @@
     {
       "location_id": "TWL00158",
       "status": 0,
-      "status_start": 1797748200000,
-      "latest_event_start": 1797713100000,
-      "latest_event_end": 1797748200000,
-      "last_updated": 1797748200000,
+      "status_start": 1798800300000,
+      "latest_event_start": 1798787700000,
+      "latest_event_end": 1798800300000,
+      "last_updated": 1798800300000,
       "source": "thames"
     },
     {
@@ -2210,10 +2210,10 @@
     {
       "location_id": "TWL00204",
       "status": 0,
-      "status_start": 1798841700000,
-      "latest_event_start": 1798837200000,
-      "latest_event_end": 1798841700000,
-      "last_updated": 1798841700000,
+      "status_start": 1798863300000,
+      "latest_event_start": 1798861500000,
+      "latest_event_end": 1798863300000,
+      "last_updated": 1798863300000,
       "source": "thames"
     },
     {
@@ -2300,10 +2300,10 @@
     {
       "location_id": "TWL00212",
       "status": 0,
-      "status_start": 1798848960000,
-      "latest_event_start": 1798848480000,
-      "latest_event_end": 1798848960000,
-      "last_updated": 1798848960000,
+      "status_start": 1798867560000,
+      "latest_event_start": 1798867320000,
+      "latest_event_end": 1798867560000,
+      "last_updated": 1798867560000,
       "source": "thames"
     },
     {
@@ -2353,11 +2353,11 @@
     },
     {
       "location_id": "TWL00217",
-      "status": 1,
-      "status_start": 1798800300000,
+      "status": 0,
+      "status_start": 1798858800000,
       "latest_event_start": 1798800300000,
-      "latest_event_end": null,
-      "last_updated": 1798800300000,
+      "latest_event_end": 1798858800000,
+      "last_updated": 1798858800000,
       "source": "thames"
     },
     {
@@ -2452,11 +2452,11 @@
     },
     {
       "location_id": "TWL00227",
-      "status": 1,
-      "status_start": 1798791300000,
+      "status": 0,
+      "status_start": 1798864200000,
       "latest_event_start": 1798791300000,
-      "latest_event_end": null,
-      "last_updated": 1798791300000,
+      "latest_event_end": 1798864200000,
+      "last_updated": 1798864200000,
       "source": "thames"
     },
     {
@@ -2480,10 +2480,10 @@
     {
       "location_id": "TWL00331",
       "status": 0,
-      "status_start": 1798846200000,
-      "latest_event_start": 1798844400000,
-      "latest_event_end": 1798846200000,
-      "last_updated": 1798846200000,
+      "status_start": 1798857000000,
+      "latest_event_start": 1798855200000,
+      "latest_event_end": 1798857000000,
+      "last_updated": 1798857000000,
       "source": "thames"
     },
     {
@@ -2659,11 +2659,11 @@
     },
     {
       "location_id": "TWL00244",
-      "status": 1,
-      "status_start": 1798800300000,
+      "status": 0,
+      "status_start": 1798852500000,
       "latest_event_start": 1798800300000,
-      "latest_event_end": null,
-      "last_updated": 1798800300000,
+      "latest_event_end": 1798852500000,
+      "last_updated": 1798852500000,
       "source": "thames"
     },
     {
@@ -2687,10 +2687,10 @@
     {
       "location_id": "TWL00423",
       "status": 0,
-      "status_start": 1782189600000,
+      "status_start": 1798810800000,
       "latest_event_start": 1782186120000,
       "latest_event_end": 1782189600000,
-      "last_updated": 1782189600000,
+      "last_updated": 1798810800000,
       "source": "thames"
     },
     {
@@ -2812,11 +2812,11 @@
     },
     {
       "location_id": "TWL00256",
-      "status": 1,
-      "status_start": 1798797600000,
+      "status": 0,
+      "status_start": 1798869600000,
       "latest_event_start": 1798797600000,
-      "latest_event_end": null,
-      "last_updated": 1798797600000,
+      "latest_event_end": 1798869600000,
+      "last_updated": 1798869600000,
       "source": "thames"
     },
     {
@@ -3172,11 +3172,11 @@
     },
     {
       "location_id": "TWL00290",
-      "status": 1,
-      "status_start": 1798812720000,
+      "status": 0,
+      "status_start": 1798849680000,
       "latest_event_start": 1798812720000,
-      "latest_event_end": null,
-      "last_updated": 1798812720000,
+      "latest_event_end": 1798849680000,
+      "last_updated": 1798849680000,
       "source": "thames"
     },
     {
@@ -3334,11 +3334,11 @@
     },
     {
       "location_id": "TWL00304",
-      "status": 1,
-      "status_start": 1798812120000,
+      "status": 0,
+      "status_start": 1798849080000,
       "latest_event_start": 1798812120000,
-      "latest_event_end": null,
-      "last_updated": 1798812120000,
+      "latest_event_end": 1798849080000,
+      "last_updated": 1798849080000,
       "source": "thames"
     },
     {
@@ -3380,10 +3380,10 @@
     {
       "location_id": "TWL00306",
       "status": 0,
-      "status_start": 1797802200000,
-      "latest_event_start": 1797723000000,
-      "latest_event_end": 1797802200000,
-      "last_updated": 1797802200000,
+      "status_start": 1798860600000,
+      "latest_event_start": 1798806600000,
+      "latest_event_end": 1798860600000,
+      "last_updated": 1798860600000,
       "source": "thames"
     },
     {
@@ -3496,11 +3496,11 @@
     },
     {
       "location_id": "TWL00313",
-      "status": 1,
-      "status_start": 1798800120000,
+      "status": 0,
+      "status_start": 1798855320000,
       "latest_event_start": 1798800120000,
-      "latest_event_end": null,
-      "last_updated": 1798800120000,
+      "latest_event_end": 1798855320000,
+      "last_updated": 1798855320000,
       "source": "thames"
     },
     {
@@ -3613,11 +3613,11 @@
     },
     {
       "location_id": "TWL00323",
-      "status": 1,
-      "status_start": 1798811100000,
+      "status": 0,
+      "status_start": 1798870500000,
       "latest_event_start": 1798811100000,
-      "latest_event_end": null,
-      "last_updated": 1798811100000,
+      "latest_event_end": 1798870500000,
+      "last_updated": 1798870500000,
       "source": "thames"
     },
     {
@@ -3784,11 +3784,11 @@
     },
     {
       "location_id": "TWL00337",
-      "status": 1,
-      "status_start": 1798798500000,
+      "status": 0,
+      "status_start": 1798865100000,
       "latest_event_start": 1798798500000,
-      "latest_event_end": null,
-      "last_updated": 1798798500000,
+      "latest_event_end": 1798865100000,
+      "last_updated": 1798865100000,
       "source": "thames"
     },
     {
@@ -4045,11 +4045,11 @@
     },
     {
       "location_id": "TWL00363",
-      "status": 1,
-      "status_start": 1798801560000,
+      "status": 0,
+      "status_start": 1798858680000,
       "latest_event_start": 1798801560000,
-      "latest_event_end": null,
-      "last_updated": 1798801560000,
+      "latest_event_end": 1798858680000,
+      "last_updated": 1798858680000,
       "source": "thames"
     },
     {
@@ -4171,11 +4171,11 @@
     },
     {
       "location_id": "TWL00377",
-      "status": 0,
-      "status_start": 1796309760000,
-      "latest_event_start": 1796233200000,
-      "latest_event_end": 1796309760000,
-      "last_updated": 1796309760000,
+      "status": 1,
+      "status_start": 1798802760000,
+      "latest_event_start": 1798802760000,
+      "latest_event_end": null,
+      "last_updated": 1798802760000,
       "source": "thames"
     },
     {
@@ -4387,11 +4387,11 @@
     },
     {
       "location_id": "TWL00106",
-      "status": 1,
-      "status_start": 1798794900000,
-      "latest_event_start": 1798794900000,
-      "latest_event_end": null,
-      "last_updated": 1798794900000,
+      "status": 0,
+      "status_start": 1798870500000,
+      "latest_event_start": 1798866000000,
+      "latest_event_end": 1798870500000,
+      "last_updated": 1798870500000,
       "source": "thames"
     },
     {
@@ -4522,11 +4522,11 @@
     },
     {
       "location_id": "TWL00402",
-      "status": 1,
-      "status_start": 1798800840000,
-      "latest_event_start": 1798800840000,
-      "latest_event_end": null,
-      "last_updated": 1798800840000,
+      "status": 0,
+      "status_start": 1798866600000,
+      "latest_event_start": 1798866360000,
+      "latest_event_end": 1798866600000,
+      "last_updated": 1798866600000,
       "source": "thames"
     },
     {
@@ -4621,20 +4621,20 @@
     },
     {
       "location_id": "TWL00413",
-      "status": 1,
-      "status_start": 1798794000000,
+      "status": 0,
+      "status_start": 1798855200000,
       "latest_event_start": 1798794000000,
-      "latest_event_end": null,
-      "last_updated": 1798794000000,
+      "latest_event_end": 1798855200000,
+      "last_updated": 1798855200000,
       "source": "thames"
     },
     {
       "location_id": "TWL00414",
-      "status": 1,
-      "status_start": 1798814700000,
+      "status": 0,
+      "status_start": 1798864200000,
       "latest_event_start": 1798814700000,
-      "latest_event_end": null,
-      "last_updated": 1798814700000,
+      "latest_event_end": 1798864200000,
+      "last_updated": 1798864200000,
       "source": "thames"
     },
     {
@@ -4729,11 +4729,11 @@
     },
     {
       "location_id": "TWL00422",
-      "status": 1,
-      "status_start": 1798801200000,
+      "status": 0,
+      "status_start": 1798865100000,
       "latest_event_start": 1798801200000,
-      "latest_event_end": null,
-      "last_updated": 1798801200000,
+      "latest_event_end": 1798865100000,
+      "last_updated": 1798865100000,
       "source": "thames"
     },
     {
@@ -5053,11 +5053,11 @@
     },
     {
       "location_id": "TWL00452",
-      "status": 1,
-      "status_start": 1798797480000,
+      "status": 0,
+      "status_start": 1798854600000,
       "latest_event_start": 1798797480000,
-      "latest_event_end": null,
-      "last_updated": 1798797480000,
+      "latest_event_end": 1798854600000,
+      "last_updated": 1798854600000,
       "source": "thames"
     },
     {
@@ -5135,10 +5135,10 @@
     {
       "location_id": "TWL00464",
       "status": 0,
-      "status_start": 1798845300000,
-      "latest_event_start": 1798837200000,
-      "latest_event_end": 1798845300000,
-      "last_updated": 1798845300000,
+      "status_start": 1798850700000,
+      "latest_event_start": 1798848900000,
+      "latest_event_end": 1798850700000,
+      "last_updated": 1798850700000,
       "source": "thames"
     },
     {
